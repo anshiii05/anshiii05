@@ -16,7 +16,7 @@ BSc Actuarial Science student at Sri Balaji University, Pune, building practical
 
 ## Projects
 - **[Insurance Claims Risk & Loss-Ratio Analytics Platform](https://github.com/anshiii05/insurance-claims-risk-platform)** (in progress): data quality audit and SQL exploration of the freMTPL2 motor insurance datasets using Python, Pandas and MySQL.
-- **[Titanic EDA](https://github.com/anshiii05/titanic-eda)**: exploratory data analysis and survival analysis using Python, Pandas and Matplotlib.
+- **[Titanic EDA](https://github.com/anshiii05/titanic-eda)**: exploratory data analysis of survival rates by passenger class, sex and age group using Python, Pandas, Matplotlib and Seaborn.
 - **[OOP To-Do App](https://github.com/anshiii05/oop-todo-app)**: command-line task manager in Python using object-oriented design, CRUD operations, JSON storage and exception handling.
 
 ## Links
